@@ -38,9 +38,7 @@ g++ main.cpp student.cpp studentManager.cpp -o OgrenciSistemi.exe
 
 # 🎓 Student Registration and Grade Management System
 
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
+
 
 This project is a comprehensive management system developed in C++, based on Object-Oriented Programming (OOP) principles. It is designed for persistent storage of student data, dynamic management, and reporting of academic performance statistics.
 
